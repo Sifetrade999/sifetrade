@@ -109,7 +109,7 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
     return;
   }
   // IMPORTANT: Replace this address with the company's real enquiry email before launch.
-  const companyEmail = "YOUR_EMAIL@example.com";
+  const companyEmail = "xjyn2006@hotmail.com";
   const subject = encodeURIComponent("SIFETRADE website enquiry");
   const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
   window.location.href = `mailto:${companyEmail}?subject=${subject}&body=${body}`;
